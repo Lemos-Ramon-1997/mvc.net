@@ -1,0 +1,47 @@
+## Compilados
+bin/
+obj/
+out/
+
+## Usuário / IDE
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider / JetBrains
+.idea/
+*.iml
+
+## Mac / Linux
+.DS_Store
+*.swp
+*.swm
+*.swo
+*.tmp
+
+## Arquivos de log
+*.log
+
+## Configs sensíveis (dependendo do projeto)
+appsettings.Development.json
+appsettings.Local.json
+
+## Dependências (caso use pacotes locais)
+packages/
+
+## Teste / Cobertura
+TestResults/
+*.coverage
+*.coveragexml
+
+## Build gerado
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Cache do NuGet
+*.nupkg
+*.snupkg
+.nuget/

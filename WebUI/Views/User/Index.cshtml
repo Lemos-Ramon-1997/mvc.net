@@ -1,0 +1,25 @@
+@model IEnumerable<Domain.Entities.User>
+
+<h2>Usuários</h2>
+<a asp-action="Create" class="btn btn-primary">Novo Usuário</a>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Username</th>
+            <th>Email</th>
+            <th>Admin</th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var user in Model)
+    {
+        <tr>
+            <td>@user.Id</td>
+            <td>@user.Username</td>
+            <td>@user.Email</td>
+            <td>@user.IsAdmin</td>
+        </tr>
+    }
+    </tbody>
+</table>
